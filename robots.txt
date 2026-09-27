@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://b.ehmmgwa.cn/sitemap.xml
